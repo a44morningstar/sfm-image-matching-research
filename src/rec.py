@@ -8,7 +8,7 @@ import deep_image_matching as dim
 
 params = {
     "dir": r"C:\DIM_uv_project\bear",
-    "pipeline":  "xfeat+lighterglue",
+    "pipeline":  "gim_dkm_extractor+gim_dkm_matcher",
     "strategy": "sequential",
     "overlap": 10,
     "quality": "high",
